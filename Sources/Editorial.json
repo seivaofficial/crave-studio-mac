@@ -1,0 +1,122 @@
+{
+  "instructions": "Подготовь краткий ответ на русском языке. Используй факты из задания. Явно отмечай предположения и непроверенные утверждения. Верни короткий заголовок и основной текст.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "body": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "title",
+      "body"
+    ],
+    "additionalProperties": false
+  },
+  "limit": 1400,
+  "agents": {
+    "scout": {
+      "instructions": "Выбери одну тему из предложенных материалов. Объясни, какое решение читатель сможет принять. Опирайся на переданные данные. Не придумывай факты, цифры и ссылки. Верни заголовок и основной текст на русском языке.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "limit": 650
+    },
+    "analyst": {
+      "instructions": "Извлеки проверяемые утверждения, единицы измерения и ограничения из предоставленных выдержек. Опирайся на переданные данные. Не придумывай факты, цифры и ссылки. Верни заголовок и основной текст на русском языке.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "limit": 1000
+    },
+    "writer": {
+      "instructions": "Напиши сценарий на 30–50 секунд. Начни с конкретного конфликта, объясни результат и заверши вопросом. Опирайся на переданные данные. Не придумывай факты, цифры и ссылки. Верни заголовок и основной текст на русском языке.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "limit": 1250
+    },
+    "editor": {
+      "instructions": "Отредактируй черновик. Сохрани авторский голос, уточнения и сильную первую фразу. Убери повторы и канцелярит. Опирайся на переданные данные. Не придумывай факты, цифры и ссылки. Верни заголовок и основной текст на русском языке.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "limit": 1500
+    },
+    "checker": {
+      "instructions": "Сверь текст только с приложенными источниками. Перечисли неточности и предложи правки. Если доказательств мало, скажи об этом. Опирайся на переданные данные. Не придумывай факты, цифры и ссылки. Верни заголовок и основной текст на русском языке.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "body"
+        ],
+        "additionalProperties": false
+      },
+      "limit": 1000
+    }
+  }
+}

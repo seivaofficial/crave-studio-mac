@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.local/
+.state/
+__pycache__/
+*.pyc
+*.db*
+*.sqlite*
+*.app/
+.env*
+*.key
+*.pem
+*.p12
+*.log
